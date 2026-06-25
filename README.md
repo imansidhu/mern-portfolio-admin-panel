@@ -13,7 +13,11 @@ A full-stack MERN portfolio website with a powerful admin dashboard to manage po
 - Contact form functionality
 - Cloudinary image upload
 - Responsive UI
+## 🔐 Authentication
 
+- Admin login system
+- JWT based authentication
+- Protected admin routes
 ## 🛠️ Tech Stack
 
 ### Frontend
