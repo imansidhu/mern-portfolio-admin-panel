@@ -1,0 +1,15 @@
+node_modules/
+**/node_modules/
+
+.env
+*.env
+
+backend/config/config.env
+
+dist/
+build/
+
+.vscode/
+.idea/
+
+*.log
